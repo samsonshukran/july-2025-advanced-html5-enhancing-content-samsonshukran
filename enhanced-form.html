@@ -8,8 +8,8 @@
     <style>
         body {
             font-family: Arial, sans-serif;
-            background-color:#ddd;
-            color: #333;
+            background-color:aliceblue;
+            color: black;
             margin: 0;
         }
         h1 {
@@ -287,7 +287,7 @@
 
         <!--Image-->
         <h3>My Favorite Nature Image</h3>
-        <img src="Media/my image.jpg image.jpg" style="max-width: 70%; height: auto; border: 2px dashed purple; border-radius: 8px;" alt="Nature Image">
+        <img src="Media/my image.jpg" style="max-width: 70%; height: auto; border: 2px dashed purple; border-radius: 8px;" alt="Nature Image">
         <p>This is a beautiful image of nature that I love. It captures the beauty in the natural world.</p>
 
         <!--Video-->
@@ -316,26 +316,26 @@
             <input type="text" name="fullname" pattern="[A-Za-z\s]+" minlength="3" required placeholder="Yusuf Shukran" autocomplete="name">
          
             <label>Email:</label>  
-            <input type="email" name="email" required placeholder="you@example.com" autocomplete="email"><br>
+            <input type="email" name="email" required placeholder="you@example.com" required autocomplete="email"><br>
          
             
             <label>Birth Date:</label>
-            <input type="date" pattern="dd/mm/yy" placeholder="1/1/2025"><br>
+            <input type="date" pattern="dd/mm/yy" placeholder="1/1/2025" required><br>
         
            <label>Website:</label>
-            <input type="url" name="website" placeholder="https://example.com" ><br>
+            <input type="url" name="website" placeholder="https://example.com" required ><br>
 
          </form>
         <form>
             <h3>Account Details</h3>
             <label>Username:</label>
-            <input type="text" name="username" placeholder="samkran1" ><br>
+            <input type="text" name="username" placeholder="samkran1" required><br>
 
             <label>Password:</label>
-            <input type="password" name="password" placeholder="@yus12" ><br>
+            <input type="password" name="password" placeholder="@yus12" required><br>
         
             <label>Confirm Password:</label>
-            <input type="password" name="confirmpassword" placeholder="@yus12" ><br>
+            <input type="password" name="confirmpassword" placeholder="@yus12" required><br>
           
         </form>
        
